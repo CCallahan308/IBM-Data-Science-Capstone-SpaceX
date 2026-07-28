@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_d70cd3fe5524e69ec05508444442c3ad {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_d70cd3fe5524e69ec05508444442c3ad" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_d70cd3fe5524e69ec05508444442c3ad = L.map(
+                "map_d70cd3fe5524e69ec05508444442c3ad",
+                {
+                    center: [28.5623, -80.5774],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 13,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_ea12995cb02b39426d6815be361d9b07 = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_ea12995cb02b39426d6815be361d9b07.addTo(map_d70cd3fe5524e69ec05508444442c3ad);
+        
+    
+            var marker_a666b02b629eb343f267e42933a0b1d2 = L.marker(
+                [28.56319718, -80.57682003],
+                {
+}
+            ).addTo(map_d70cd3fe5524e69ec05508444442c3ad);
+        
+    
+            var icon_33e93110615bfd1dffaecc33e296cb08 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "rocket",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5762ea3569ba638b8183dbc77610d708 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_17ac0ff93de3e7727b0bd96745a8605e = $(`<div id="html_17ac0ff93de3e7727b0bd96745a8605e" style="width: 100.0%; height: 100.0%;">CCAFS SLC-40</div>`)[0];
+                popup_5762ea3569ba638b8183dbc77610d708.setContent(html_17ac0ff93de3e7727b0bd96745a8605e);
+            
+        
+
+        marker_a666b02b629eb343f267e42933a0b1d2.bindPopup(popup_5762ea3569ba638b8183dbc77610d708)
+        ;
+
+        
+    
+    
+                marker_a666b02b629eb343f267e42933a0b1d2.setIcon(icon_33e93110615bfd1dffaecc33e296cb08);
+            
+    
+            var poly_line_2e41c0c0b16616dc57bf266a5caa1919 = L.polyline(
+                [[28.56319718, -80.57682003], [28.56367, -80.57163]],
+                {"bubblingMouseEvents": true, "color": "#ee9b00", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#ee9b00", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_d70cd3fe5524e69ec05508444442c3ad);
+        
+    
+            var marker_d8d43d656f6c2cb09f45f5604af1c344 = L.marker(
+                [28.56367, -80.57163],
+                {
+}
+            ).addTo(map_d70cd3fe5524e69ec05508444442c3ad);
+        
+    
+            var div_icon_be13cfb77c836401c54c5a1e5fd1ecd9 = L.divIcon({
+  "html": "\u003cdiv style=\"font-size:11px;font-weight:700;color:#bb3e03;\"\u003eCoastline 0.51 km\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_d8d43d656f6c2cb09f45f5604af1c344.setIcon(div_icon_be13cfb77c836401c54c5a1e5fd1ecd9);
+            
+    
+            var poly_line_45071c646127056e9b6807a41b94f456 = L.polyline(
+                [[28.56319718, -80.57682003], [28.57209, -80.58527]],
+                {"bubblingMouseEvents": true, "color": "#ee9b00", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#ee9b00", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_d70cd3fe5524e69ec05508444442c3ad);
+        
+    
+            var marker_e5c65ee7329de1c04d4ef7e160fce827 = L.marker(
+                [28.57209, -80.58527],
+                {
+}
+            ).addTo(map_d70cd3fe5524e69ec05508444442c3ad);
+        
+    
+            var div_icon_3ca9164aadd50db4ae2174a1e72e8167 = L.divIcon({
+  "html": "\u003cdiv style=\"font-size:11px;font-weight:700;color:#bb3e03;\"\u003eRailway 1.29 km\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_e5c65ee7329de1c04d4ef7e160fce827.setIcon(div_icon_3ca9164aadd50db4ae2174a1e72e8167);
+            
+    
+            var poly_line_63914099e1419ad7307cb0f320ec5d12 = L.polyline(
+                [[28.56319718, -80.57682003], [28.56335, -80.57085]],
+                {"bubblingMouseEvents": true, "color": "#ee9b00", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#ee9b00", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_d70cd3fe5524e69ec05508444442c3ad);
+        
+    
+            var marker_63047aea2e4d9e9a711359dc10e83174 = L.marker(
+                [28.56335, -80.57085],
+                {
+}
+            ).addTo(map_d70cd3fe5524e69ec05508444442c3ad);
+        
+    
+            var div_icon_454d83689dcec26d8a3d3733af9c7b02 = L.divIcon({
+  "html": "\u003cdiv style=\"font-size:11px;font-weight:700;color:#bb3e03;\"\u003eHighway 0.58 km\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_63047aea2e4d9e9a711359dc10e83174.setIcon(div_icon_454d83689dcec26d8a3d3733af9c7b02);
+            
+    
+            var poly_line_d8bdbb0de4f6c0f106a49bc9c52c55c7 = L.polyline(
+                [[28.56319718, -80.57682003], [28.61208, -80.80764]],
+                {"bubblingMouseEvents": true, "color": "#ee9b00", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#ee9b00", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_d70cd3fe5524e69ec05508444442c3ad);
+        
+    
+            var marker_b83fa08d831e29eaea6c58c20287be6c = L.marker(
+                [28.61208, -80.80764],
+                {
+}
+            ).addTo(map_d70cd3fe5524e69ec05508444442c3ad);
+        
+    
+            var div_icon_2324f0576917650d17d715c23b65edeb = L.divIcon({
+  "html": "\u003cdiv style=\"font-size:11px;font-weight:700;color:#bb3e03;\"\u003eCity (Titusville) 23.18 km\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_b83fa08d831e29eaea6c58c20287be6c.setIcon(div_icon_2324f0576917650d17d715c23b65edeb);
+            
+    
+            var marker_5713176185510d76dd36ce27a59b3d32 = L.marker(
+                [28.56230197, -80.57735648],
+                {
+}
+            ).addTo(map_d70cd3fe5524e69ec05508444442c3ad);
+        
+    
+            var icon_ca2d91c26c05807eb8499d5637e8aac0 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "rocket",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_adf090eda7cb9b775a6cd608b7ec030e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6bcb7a51f3ae910abdb6e20674624214 = $(`<div id="html_6bcb7a51f3ae910abdb6e20674624214" style="width: 100.0%; height: 100.0%;">CCAFS LC-40</div>`)[0];
+                popup_adf090eda7cb9b775a6cd608b7ec030e.setContent(html_6bcb7a51f3ae910abdb6e20674624214);
+            
+        
+
+        marker_5713176185510d76dd36ce27a59b3d32.bindPopup(popup_adf090eda7cb9b775a6cd608b7ec030e)
+        ;
+
+        
+    
+    
+                marker_5713176185510d76dd36ce27a59b3d32.setIcon(icon_ca2d91c26c05807eb8499d5637e8aac0);
+            
+    
+            var poly_line_6eedf1c510de3302289a6a15a1615306 = L.polyline(
+                [[28.56230197, -80.57735648], [28.56367, -80.57163]],
+                {"bubblingMouseEvents": true, "color": "#ee9b00", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#ee9b00", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_d70cd3fe5524e69ec05508444442c3ad);
+        
+    
+            var marker_6285151e8efc94cfe129bca900f7774d = L.marker(
+                [28.56367, -80.57163],
+                {
+}
+            ).addTo(map_d70cd3fe5524e69ec05508444442c3ad);
+        
+    
+            var div_icon_c90596989f2eb36e9f0ea42a70cd83ab = L.divIcon({
+  "html": "\u003cdiv style=\"font-size:11px;font-weight:700;color:#bb3e03;\"\u003eCoastline 0.58 km\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_6285151e8efc94cfe129bca900f7774d.setIcon(div_icon_c90596989f2eb36e9f0ea42a70cd83ab);
+            
+    
+            var poly_line_aef51420f08f89bda50611576591beba = L.polyline(
+                [[28.56230197, -80.57735648], [28.57209, -80.58527]],
+                {"bubblingMouseEvents": true, "color": "#ee9b00", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#ee9b00", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_d70cd3fe5524e69ec05508444442c3ad);
+        
+    
+            var marker_a7a6b640185f87eaee1111199a5e80b8 = L.marker(
+                [28.57209, -80.58527],
+                {
+}
+            ).addTo(map_d70cd3fe5524e69ec05508444442c3ad);
+        
+    
+            var div_icon_e3acc3d8c124132cb804f0eb4c8e010e = L.divIcon({
+  "html": "\u003cdiv style=\"font-size:11px;font-weight:700;color:#bb3e03;\"\u003eRailway 1.33 km\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_a7a6b640185f87eaee1111199a5e80b8.setIcon(div_icon_e3acc3d8c124132cb804f0eb4c8e010e);
+            
+    
+            var poly_line_6437608e20fed929471f9ac461c0f8e9 = L.polyline(
+                [[28.56230197, -80.57735648], [28.56335, -80.57085]],
+                {"bubblingMouseEvents": true, "color": "#ee9b00", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#ee9b00", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_d70cd3fe5524e69ec05508444442c3ad);
+        
+    
+            var marker_4c18c92e022b8df6095e71953c63665f = L.marker(
+                [28.56335, -80.57085],
+                {
+}
+            ).addTo(map_d70cd3fe5524e69ec05508444442c3ad);
+        
+    
+            var div_icon_55a07affce3684b6f7dbe48f40b9fcca = L.divIcon({
+  "html": "\u003cdiv style=\"font-size:11px;font-weight:700;color:#bb3e03;\"\u003eHighway 0.65 km\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_4c18c92e022b8df6095e71953c63665f.setIcon(div_icon_55a07affce3684b6f7dbe48f40b9fcca);
+            
+    
+            var poly_line_203f09d4b00dd6e715f1214da669a6e5 = L.polyline(
+                [[28.56230197, -80.57735648], [28.61208, -80.80764]],
+                {"bubblingMouseEvents": true, "color": "#ee9b00", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#ee9b00", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_d70cd3fe5524e69ec05508444442c3ad);
+        
+    
+            var marker_b895db492e2af3b243d0fbe5e6b8d596 = L.marker(
+                [28.61208, -80.80764],
+                {
+}
+            ).addTo(map_d70cd3fe5524e69ec05508444442c3ad);
+        
+    
+            var div_icon_d4e852415f6cd2c9a2a3c74cb65bf243 = L.divIcon({
+  "html": "\u003cdiv style=\"font-size:11px;font-weight:700;color:#bb3e03;\"\u003eCity (Titusville) 23.16 km\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_b895db492e2af3b243d0fbe5e6b8d596.setIcon(div_icon_d4e852415f6cd2c9a2a3c74cb65bf243);
+            
+    
+            var marker_fea01b91ee653268e059e61ebdb71f7a = L.marker(
+                [28.57325457, -80.64689529],
+                {
+}
+            ).addTo(map_d70cd3fe5524e69ec05508444442c3ad);
+        
+    
+            var icon_4b28515e3e85dbd6dbf9b9ab4ffb01f0 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "rocket",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_58ed2eb97d2895459230dd0be6c5d73c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9a3d6b84b524deceabd91ffaf60c31c4 = $(`<div id="html_9a3d6b84b524deceabd91ffaf60c31c4" style="width: 100.0%; height: 100.0%;">KSC LC-39A</div>`)[0];
+                popup_58ed2eb97d2895459230dd0be6c5d73c.setContent(html_9a3d6b84b524deceabd91ffaf60c31c4);
+            
+        
+
+        marker_fea01b91ee653268e059e61ebdb71f7a.bindPopup(popup_58ed2eb97d2895459230dd0be6c5d73c)
+        ;
+
+        
+    
+    
+                marker_fea01b91ee653268e059e61ebdb71f7a.setIcon(icon_4b28515e3e85dbd6dbf9b9ab4ffb01f0);
+            
+    
+            var poly_line_fc9a0fdc9134297a15473af3a2def019 = L.polyline(
+                [[28.57325457, -80.64689529], [28.62306, -80.58079]],
+                {"bubblingMouseEvents": true, "color": "#ee9b00", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#ee9b00", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_d70cd3fe5524e69ec05508444442c3ad);
+        
+    
+            var marker_dca1056dc88b78f4d74fb4f6667c50d3 = L.marker(
+                [28.62306, -80.58079],
+                {
+}
+            ).addTo(map_d70cd3fe5524e69ec05508444442c3ad);
+        
+    
+            var div_icon_94a205f0c44f51e752b68735665f3e4f = L.divIcon({
+  "html": "\u003cdiv style=\"font-size:11px;font-weight:700;color:#bb3e03;\"\u003eCoastline 8.50 km\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_dca1056dc88b78f4d74fb4f6667c50d3.setIcon(div_icon_94a205f0c44f51e752b68735665f3e4f);
+            
+    
+            var poly_line_13405e04aa0c0e0acb818892abc18d4e = L.polyline(
+                [[28.57325457, -80.64689529], [28.57306, -80.65229]],
+                {"bubblingMouseEvents": true, "color": "#ee9b00", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#ee9b00", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_d70cd3fe5524e69ec05508444442c3ad);
+        
+    
+            var marker_457a1a52f3a24e940159fb2de8078a87 = L.marker(
+                [28.57306, -80.65229],
+                {
+}
+            ).addTo(map_d70cd3fe5524e69ec05508444442c3ad);
+        
+    
+            var div_icon_fced13a8ed0bf00f9abb0a38bb9ba598 = L.divIcon({
+  "html": "\u003cdiv style=\"font-size:11px;font-weight:700;color:#bb3e03;\"\u003eRailway 0.53 km\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_457a1a52f3a24e940159fb2de8078a87.setIcon(div_icon_fced13a8ed0bf00f9abb0a38bb9ba598);
+            
+    
+            var poly_line_9d427b093f241f580afe480f6fa59391 = L.polyline(
+                [[28.57325457, -80.64689529], [28.57368, -80.6537]],
+                {"bubblingMouseEvents": true, "color": "#ee9b00", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#ee9b00", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_d70cd3fe5524e69ec05508444442c3ad);
+        
+    
+            var marker_5591b95895d9cceeee42ec66da228be4 = L.marker(
+                [28.57368, -80.6537],
+                {
+}
+            ).addTo(map_d70cd3fe5524e69ec05508444442c3ad);
+        
+    
+            var div_icon_27ea4dde8caeb8b69a1bcc528876ae52 = L.divIcon({
+  "html": "\u003cdiv style=\"font-size:11px;font-weight:700;color:#bb3e03;\"\u003eHighway 0.67 km\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_5591b95895d9cceeee42ec66da228be4.setIcon(div_icon_27ea4dde8caeb8b69a1bcc528876ae52);
+            
+    
+            var poly_line_3239cf93ff3fe63de9ccd29d81445e5a = L.polyline(
+                [[28.57325457, -80.64689529], [28.61208, -80.80764]],
+                {"bubblingMouseEvents": true, "color": "#ee9b00", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#ee9b00", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_d70cd3fe5524e69ec05508444442c3ad);
+        
+    
+            var marker_e9b9064be0fb0666b087588b3bda8af9 = L.marker(
+                [28.61208, -80.80764],
+                {
+}
+            ).addTo(map_d70cd3fe5524e69ec05508444442c3ad);
+        
+    
+            var div_icon_51471dc0f6218c948ec59803299b3dcc = L.divIcon({
+  "html": "\u003cdiv style=\"font-size:11px;font-weight:700;color:#bb3e03;\"\u003eCity (Titusville) 16.28 km\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_e9b9064be0fb0666b087588b3bda8af9.setIcon(div_icon_51471dc0f6218c948ec59803299b3dcc);
+            
+    
+            var marker_a22788c4678c1c3b64872b95101d5f93 = L.marker(
+                [34.63283416, -120.6107455],
+                {
+}
+            ).addTo(map_d70cd3fe5524e69ec05508444442c3ad);
+        
+    
+            var icon_e5d56c804bda078c23fa63b69abf7ee5 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "rocket",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1fb1bb07abc8d789a625aad4dc34caa2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6a7011f2603e05e6bb526c70065845f4 = $(`<div id="html_6a7011f2603e05e6bb526c70065845f4" style="width: 100.0%; height: 100.0%;">VAFB SLC-4E</div>`)[0];
+                popup_1fb1bb07abc8d789a625aad4dc34caa2.setContent(html_6a7011f2603e05e6bb526c70065845f4);
+            
+        
+
+        marker_a22788c4678c1c3b64872b95101d5f93.bindPopup(popup_1fb1bb07abc8d789a625aad4dc34caa2)
+        ;
+
+        
+    
+    
+                marker_a22788c4678c1c3b64872b95101d5f93.setIcon(icon_e5d56c804bda078c23fa63b69abf7ee5);
+            
+    
+            var poly_line_a95b826a06abfed3bf02cfe9518653dd = L.polyline(
+                [[34.63283416, -120.6107455], [34.63667, -120.625]],
+                {"bubblingMouseEvents": true, "color": "#ee9b00", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#ee9b00", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_d70cd3fe5524e69ec05508444442c3ad);
+        
+    
+            var marker_7305506f60af61f9c6496a059f60b5a3 = L.marker(
+                [34.63667, -120.625],
+                {
+}
+            ).addTo(map_d70cd3fe5524e69ec05508444442c3ad);
+        
+    
+            var div_icon_6e5a532b5ff3a60da3efd59ad3137d94 = L.divIcon({
+  "html": "\u003cdiv style=\"font-size:11px;font-weight:700;color:#bb3e03;\"\u003eCoastline 1.37 km\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_7305506f60af61f9c6496a059f60b5a3.setIcon(div_icon_6e5a532b5ff3a60da3efd59ad3137d94);
+            
+    
+            var poly_line_4f37c31207977d611a671e9e542c4c75 = L.polyline(
+                [[34.63283416, -120.6107455], [34.63659, -120.62384]],
+                {"bubblingMouseEvents": true, "color": "#ee9b00", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#ee9b00", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_d70cd3fe5524e69ec05508444442c3ad);
+        
+    
+            var marker_aee786e8e9eb03a7711fb44f7e0052fe = L.marker(
+                [34.63659, -120.62384],
+                {
+}
+            ).addTo(map_d70cd3fe5524e69ec05508444442c3ad);
+        
+    
+            var div_icon_87dd2082822a8ae232971293997fc19c = L.divIcon({
+  "html": "\u003cdiv style=\"font-size:11px;font-weight:700;color:#bb3e03;\"\u003eRailway 1.27 km\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_aee786e8e9eb03a7711fb44f7e0052fe.setIcon(div_icon_87dd2082822a8ae232971293997fc19c);
+            
+    
+            var poly_line_34b3ebc7c0254284bd8ecbde580f2e72 = L.polyline(
+                [[34.63283416, -120.6107455], [34.63332, -120.6236]],
+                {"bubblingMouseEvents": true, "color": "#ee9b00", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#ee9b00", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_d70cd3fe5524e69ec05508444442c3ad);
+        
+    
+            var marker_1ec79f768ba0f33d0c5a2d616bf1a6a1 = L.marker(
+                [34.63332, -120.6236],
+                {
+}
+            ).addTo(map_d70cd3fe5524e69ec05508444442c3ad);
+        
+    
+            var div_icon_2c0ee7048a55129ea8fe5855c6eb9ead = L.divIcon({
+  "html": "\u003cdiv style=\"font-size:11px;font-weight:700;color:#bb3e03;\"\u003eHighway 1.18 km\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_1ec79f768ba0f33d0c5a2d616bf1a6a1.setIcon(div_icon_2c0ee7048a55129ea8fe5855c6eb9ead);
+            
+    
+            var poly_line_51d07ab0c7fac111e7a17cc13623aeeb = L.polyline(
+                [[34.63283416, -120.6107455], [34.63915, -120.45771]],
+                {"bubblingMouseEvents": true, "color": "#ee9b00", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#ee9b00", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_d70cd3fe5524e69ec05508444442c3ad);
+        
+    
+            var marker_e519ee597599a83877bedca326e6ab87 = L.marker(
+                [34.63915, -120.45771],
+                {
+}
+            ).addTo(map_d70cd3fe5524e69ec05508444442c3ad);
+        
+    
+            var div_icon_d908cc0abf8d686735fd89d14577d891 = L.divIcon({
+  "html": "\u003cdiv style=\"font-size:11px;font-weight:700;color:#bb3e03;\"\u003eCity (Lompoc) 14.02 km\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_e519ee597599a83877bedca326e6ab87.setIcon(div_icon_d908cc0abf8d686735fd89d14577d891);
+            
+</script>
+</html>

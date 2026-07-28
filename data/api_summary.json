@@ -1,0 +1,15 @@
+{
+  "endpoint": "https://cf-courses-data.s3.us.cloud-object-storage.appdomain.cloud/IBM-DS0321EN-SkillsNetwork/datasets/dataset_part_1.csv",
+  "live_api": false,
+  "falcon9_rows": 90,
+  "date_range": [
+    "2010-06-04",
+    "2020-11-05"
+  ],
+  "null_payload_mass": 0,
+  "launch_sites": [
+    "CCAFS SLC 40",
+    "KSC LC 39A",
+    "VAFB SLC 4E"
+  ]
+}

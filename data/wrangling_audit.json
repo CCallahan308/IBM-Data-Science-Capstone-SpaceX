@@ -1,0 +1,29 @@
+{
+  "rows_in": 90,
+  "nulls_before": {
+    "FlightNumber": 0,
+    "Date": 0,
+    "BoosterVersion": 0,
+    "PayloadMass": 0,
+    "Orbit": 0,
+    "LaunchSite": 0,
+    "Outcome": 0,
+    "Flights": 0,
+    "GridFins": 0,
+    "Reused": 0,
+    "Legs": 0,
+    "LandingPad": 26,
+    "Block": 0,
+    "ReusedCount": 0,
+    "Serial": 0,
+    "Longitude": 0,
+    "Latitude": 0
+  },
+  "payload_mass_mean_imputed": 6104.96,
+  "class_balance": {
+    "0": 30,
+    "1": 60
+  },
+  "success_rate": 0.6667,
+  "feature_columns": 81
+}

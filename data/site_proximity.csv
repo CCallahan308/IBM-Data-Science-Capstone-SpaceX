@@ -1,0 +1,17 @@
+Launch Site,Feature,Distance (km)
+CCAFS SLC-40,Coastline,0.51
+CCAFS SLC-40,Railway,1.29
+CCAFS SLC-40,Highway,0.58
+CCAFS SLC-40,City (Titusville),23.18
+CCAFS LC-40,Coastline,0.58
+CCAFS LC-40,Railway,1.33
+CCAFS LC-40,Highway,0.65
+CCAFS LC-40,City (Titusville),23.16
+KSC LC-39A,Coastline,8.5
+KSC LC-39A,Railway,0.53
+KSC LC-39A,Highway,0.67
+KSC LC-39A,City (Titusville),16.28
+VAFB SLC-4E,Coastline,1.37
+VAFB SLC-4E,Railway,1.27
+VAFB SLC-4E,Highway,1.18
+VAFB SLC-4E,City (Lompoc),14.02

@@ -1,0 +1,114 @@
+{
+  "champion": "Decision Tree",
+  "test_size": 0.2,
+  "random_state": 42,
+  "n_train": 72,
+  "n_test": 18,
+  "results": {
+    "Logistic Regression": {
+      "best_params": {
+        "C": 0.1,
+        "penalty": "l2",
+        "solver": "lbfgs"
+      },
+      "cv_accuracy": 0.85,
+      "test_accuracy": 0.8333,
+      "precision": 0.8,
+      "recall": 1.0,
+      "f1": 0.8889,
+      "confusion_matrix": [
+        [
+          3,
+          3
+        ],
+        [
+          0,
+          12
+        ]
+      ]
+    },
+    "Support Vector Machine": {
+      "best_params": {
+        "C": 1.0,
+        "gamma": 0.0316,
+        "kernel": "sigmoid"
+      },
+      "cv_accuracy": 0.85,
+      "test_accuracy": 0.8333,
+      "precision": 0.8,
+      "recall": 1.0,
+      "f1": 0.8889,
+      "confusion_matrix": [
+        [
+          3,
+          3
+        ],
+        [
+          0,
+          12
+        ]
+      ]
+    },
+    "Decision Tree": {
+      "best_params": {
+        "criterion": "gini",
+        "max_depth": 2,
+        "max_features": "sqrt",
+        "min_samples_leaf": 1,
+        "min_samples_split": 2,
+        "splitter": "best"
+      },
+      "cv_accuracy": 0.8625,
+      "test_accuracy": 0.8889,
+      "precision": 0.9167,
+      "recall": 0.9167,
+      "f1": 0.9167,
+      "confusion_matrix": [
+        [
+          5,
+          1
+        ],
+        [
+          1,
+          11
+        ]
+      ]
+    },
+    "K-Nearest Neighbors": {
+      "best_params": {
+        "algorithm": "auto",
+        "n_neighbors": 7,
+        "p": 1
+      },
+      "cv_accuracy": 0.85,
+      "test_accuracy": 0.7778,
+      "precision": 0.75,
+      "recall": 1.0,
+      "f1": 0.8571,
+      "confusion_matrix": [
+        [
+          2,
+          4
+        ],
+        [
+          0,
+          12
+        ]
+      ]
+    }
+  },
+  "top_features": {
+    "LandingPad_None": 0.8634,
+    "LandingPad_5e9e3032383ecb761634e7cb": 0.0975,
+    "FlightNumber": 0.0391,
+    "PayloadMass": 0.0,
+    "Flights": 0.0,
+    "GridFins": 0.0,
+    "Reused": 0.0,
+    "Block": 0.0,
+    "ReusedCount": 0.0,
+    "Orbit_GEO": 0.0,
+    "Orbit_GTO": 0.0,
+    "Orbit_HEO": 0.0
+  }
+}

@@ -1,0 +1,27 @@
+# --- Environment: never commit, platform-specific and large -----------------
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# --- Diagnostics and repair tooling: useful locally, noise in the repo -------
+diagnose.py
+diagnose.txt
+logs/
+*.log
+
+# --- Regenerated on every run -----------------------------------------------
+data/spacex.db
+data/dataset_part_1_mirror.csv
+outputs/deck.html
+
+# --- OS cruft ---------------------------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Committed on purpose: src/, build_report.py, run_all.*, slides/deck.md,
+# requirements.txt, data/*.csv, data/*.json, figures/*.png, the two interactive
+# Folium maps in outputs/, and the built PDF.
