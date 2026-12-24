@@ -25,3 +25,6 @@ desktop.ini
 # Committed on purpose: src/, build_report.py, run_all.*, slides/deck.md,
 # requirements.txt, data/*.csv, data/*.json, figures/*.png, the two interactive
 # Folium maps in outputs/, and the built PDF.
+
+# CodeGraph local index (rebuilt per machine with `codegraph init`)
+.codegraph/
